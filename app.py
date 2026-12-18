@@ -35,7 +35,7 @@ def check_db():
 @app.route("/")
 def index():
     return jsonify({
-        "name": "saleh",
+        "name": "saleh ta",
         "status": "running",
         "service": "devops-webapp",
         "version": APP_VERSION
