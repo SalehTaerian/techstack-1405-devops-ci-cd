@@ -46,6 +46,7 @@ def index():
 def health():
     db_ok = check_db()
     return jsonify({
+        "name": "saleh",
         "healthy": db_ok,
         "database": "connected" if db_ok else "disconnected",
         "version": APP_VERSION
